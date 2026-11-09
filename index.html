@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Privacy Policy for the PIVORA Android app, published by Pixplank.">
+<title>PIVORA Privacy Policy</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" hreflang="ar" href="ar/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the policy</a>
+<div class="page">
+<header>
+<p class="lang"><a href="ar/" hreflang="ar" lang="ar">العربية</a></p>
+<h1>PIVORA Privacy Policy</h1>
+<p class="meta">Effective date: November 10, 2026</p>
+<p class="meta">Applies to PIVORA for Android, version 1.0.0.</p>
+</header>
+<main id="main">
+
+<section class="summary" aria-labelledby="summary">
+<h2 id="summary">The short version</h2>
+<ul>
+<li>Your records are stored on your phone, and Pixplank runs no server for PIVORA.</li>
+<li>A Google account is required, and encrypted backups to a hidden folder in your own Google Drive are mandatory.</li>
+<li>Your records may include other people's names and payment details.</li>
+<li>Google can see limited information about the backup files, but not the contents of your records.</li>
+<li>If you lose your Recovery Key and the keys on your phone, your backups cannot be opened.</li>
+<li>Uninstalling PIVORA does not delete your backups in Google Drive.</li>
+</ul>
+</section>
+
+<section aria-labelledby="s1">
+<h2 id="s1">1. Who we are</h2>
+<p>PIVORA is a mobile app for managing work and money. It is published by Pixplank ("we", "us").</p>
+<p>Privacy contact: <a href="mailto:pixplank.support@gmail.com">pixplank.support@gmail.com</a></p>
+</section>
+
+<section aria-labelledby="s2">
+<h2 id="s2">2. What PIVORA is not</h2>
+<p>PIVORA does not create a Pixplank account for you, and we do not run servers for it. PIVORA's own network code connects only to Google's API address, over HTTPS. PIVORA does not connect to banks, and it does not make payments, transfer money or provide loans. It keeps the records you enter.</p>
+</section>
+
+<section aria-labelledby="s3">
+<h2 id="s3">3. Information stored on your phone</h2>
+<p>PIVORA stores the following in storage private to the app.</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Type</th><th scope="col">What it includes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Financial records</th><td>Accounts, payments received and made, costs, balances, currencies, and the history of those records.</td></tr>
+<tr><th scope="row">Debts</th><td>Debts you record, with amounts, schedules, due dates, follow-ups and allocations.</td></tr>
+<tr><th scope="row">Work records</th><td>Customers, estimates, jobs, stages, installments and related notes. In this version, one Carpentry workshop project.</td></tr>
+<tr><th scope="row">Other people's information</th><td>Names of customers and other people you record, and payment details you enter for them, such as a label, a value and a note.</td></tr>
+<tr><th scope="row">Attachments</th><td>Files you attach as proof, of any type, up to 20 MB each. PIVORA does not remove information embedded in a file, such as the date or location stored in a photo.</td></tr>
+<tr><th scope="row">Settings and security</th><td>Language, appearance, notification times and backup preferences. App Lock settings and the data used to check your PIVORA PIN.</td></tr>
+<tr><th scope="row">Google account details</th><td>Your Google account's email address and a SHA-256 hash of Google's identifier for your account.</td></tr>
+<tr><th scope="row">Safety copies</th><td>Before an app update changes how records are stored, an encrypted copy of the database. It stays on the phone.</td></tr>
+</tbody>
+</table></div>
+<p>Please enter other people's information only where you are entitled to do so.</p>
+<p><strong>How it is protected.</strong> Attachments, backup keys and the PIN check data are encrypted with keys held in the Android Keystore. The records database is protected by your phone's device encryption, and <strong>not</strong> by an additional PIVORA key. While a backup is being prepared, a temporary unencrypted copy of the database exists in the app's private cache. It is removed afterwards.</p>
+<p>Fingerprint and face unlock are handled by Android. PIVORA does not receive your biometric data. Android's own cloud backup and device-to-device transfer are configured to copy no PIVORA data.</p>
+</section>
+
+<section aria-labelledby="s4">
+<h2 id="s4">4. Google Sign-In and Google access</h2>
+<p>A Google account is required. PIVORA uses Sign in with Google to choose the Google Drive account for its backups. Sign-in runs through Google Play services on your phone.</p>
+<ul>
+<li>PIVORA asks only for the <code>drive.appdata</code> permission, which covers its own hidden app-data folder in your Drive. It does not give PIVORA access to your other Drive files.</li>
+<li>PIVORA reads your email address and Google's account identifier to keep using the same account. It also asks Google for the email address of the connected Drive account, to confirm the match.</li>
+<li>This information is used only to operate backups. It is not sent to Pixplank and is not included in backups.</li>
+<li>If your Google account's email address changes, PIVORA currently refuses to reconnect and backups pause.</li>
+</ul>
+<p>Google handles sign-in and Drive under its own terms and <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+</section>
+
+<section aria-labelledby="s5">
+<h2 id="s5">5. Encrypted backups in Google Drive</h2>
+<p>Backups are required and cannot be turned off. PIVORA makes one when setup finishes, then about every 7 days when a network is available. You can choose Wi-Fi only, and you can postpone a backup by up to 14 days. Backups use your Google Drive storage.</p>
+<p><strong>What is included:</strong> the records database, attachments, and general and notification settings. App Lock and PIN settings are not included, and neither are your Google email address or account hash.</p>
+<p><strong>Encryption:</strong> these contents are encrypted on your phone before upload, using AES-256-GCM. They can be opened only with the keys on your phone or with your Recovery Key. Pixplank holds no key to your backups.</p>
+<p><strong>What Google can see.</strong> Encryption hides your records, but Google, as the storage provider, can see:</p>
+<ul>
+<li>the Google account the files belong to, and network details of the requests, such as your IP address;</li>
+<li>file names, which contain "pivora", the kind of file, random identifiers and a hash of the encrypted file;</li>
+<li>file sizes, dates, how many files exist and how often backups are made;</li>
+<li>small ownership and verification records, which are authenticated but not encrypted. They hold random identifiers, timestamps, sizes and hashes, and no record content.</li>
+</ul>
+</section>
+
+<section aria-labelledby="s6">
+<h2 id="s6">6. Your Recovery Key</h2>
+<p>PIVORA shows you a Recovery Key during setup. It is needed to restore your backups on another installation. PIVORA does not keep it after setup, and neither Pixplank nor Google has it.</p>
+<p><strong>A lost Recovery Key cannot be replaced.</strong> If you lose it and also lose the keys on your phone, your backups can never be opened.</p>
+<p>Keep it somewhere safe. If you use the copy button, the key goes to your phone's clipboard, where it remains until something replaces it. PIVORA marks it as sensitive, but does not clear it automatically.</p>
+</section>
+
+<section aria-labelledby="s7">
+<h2 id="s7">7. Who receives information</h2>
+<ul>
+<li><strong>Google</strong> receives the information described in sections 4, 5 and 8.</li>
+<li><strong>People and apps you choose.</strong> PDF and Excel exports leave PIVORA only when you save or share them. What happens next depends on where you send them.</li>
+<li><strong>Pixplank</strong> receives what you send us if you contact us, and the Google Play information in section 8.</li>
+</ul>
+<p>We do not sell your information. PIVORA contains no advertising, no analytics or crash-reporting software, and no advertising ID.</p>
+<p>PIVORA does include Google's sign-in and Play services libraries, which are Google's software.</p>
+</section>
+
+<section aria-labelledby="s8">
+<h2 id="s8">8. Google Play diagnostics</h2>
+<p>PIVORA is distributed through Google Play. Google may provide us with information about the app, such as install statistics, ratings, reviews, and crash and app-not-responding reports. Google collects this under its own terms and your device's settings, not through code we added to PIVORA. We may use it for troubleshooting.</p>
+</section>
+
+<section aria-labelledby="s9">
+<h2 id="s9">9. Android permissions</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Permission</th><th scope="col">Why it is present</th></tr></thead>
+<tbody>
+<tr><td><code>INTERNET</code></td><td>Google sign-in and backups.</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Local reminders, if you allow them.</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Rescheduling local work after a restart.</td></tr>
+<tr><td><code>USE_BIOMETRIC</code></td><td>Optional fingerprint or face unlock.</td></tr>
+<tr><td><code>USE_FINGERPRINT</code></td><td>Fingerprint unlock on older Android versions.</td></tr>
+<tr><td><code>WAKE_LOCK</code></td><td>Added by Android's background-work library.</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Checking network conditions before a backup.</td></tr>
+<tr><td><code>FOREGROUND_SERVICE</code></td><td>Added by Android's background-work library. PIVORA does not start a foreground service.</td></tr>
+<tr><td><code>com.pivora.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>Internal to the app, added by an Android library.</td></tr>
+</tbody>
+</table></div>
+<p>PIVORA does not request access to your contacts, location, camera or microphone. You choose attachments yourself using Android's file picker.</p>
+</section>
+
+<section aria-labelledby="s10">
+<h2 id="s10">10. Notifications and exports</h2>
+<p>Notifications are created on your phone. They show the type of action and counts, never names or amounts. Temporary copies of shared exports are removed about an hour after your latest share.</p>
+</section>
+
+<section aria-labelledby="s11">
+<h2 id="s11">11. How long information is kept</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Information</th><th scope="col">How long</th></tr></thead>
+<tbody>
+<tr><td>Records on your phone</td><td>Until you delete them or delete all PIVORA data. Financial history is corrected or reversed instead of being erased, while payment details can be edited and deleted.</td></tr>
+<tr><td>Google address and account hash</td><td>On the phone, until you delete all PIVORA data.</td></tr>
+<tr><td>Backups in Google Drive</td><td>PIVORA is designed to keep the newest 3 verified backups of your phone and remove older ones automatically. Once a phone has 3 verified backups of its own, it is also designed to be able to remove backups of an earlier installation of the same data that it took over. See section 13 for important limits.</td></tr>
+<tr><td>Key files and ownership records in Drive</td><td>PIVORA is designed not to remove these automatically. They remain until you delete your backups.</td></tr>
+<tr><td>Safety copies on the phone</td><td>Removed automatically once a newer verified backup exists, or sooner if you delete them in Settings.</td></tr>
+<tr><td>Messages you send us</td><td>Messages are kept in our support email account. We have not set a fixed period for keeping them.</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section aria-labelledby="s12">
+<h2 id="s12">12. Deleting information and removing access</h2>
+<p>There is no Pixplank account to delete. PIVORA is designed to carry out these actions as described below, separately from one another. See section 13 for important limits.</p>
+<ul>
+<li><strong>Delete all PIVORA data on this phone</strong> (Settings, Data on this phone), after your PIVORA PIN. Deletes the records, attachments, settings, App Lock data, backup keys, stored Google details and safety copies. PIVORA is designed to remove any of its Android Keystore keys that remain the next time it starts. It does <strong>not</strong> delete your backups in Google Drive.</li>
+<li><strong>Delete backups in Google Drive</strong> (Settings, Cloud backup), after your PIVORA PIN. Deletes PIVORA's backups, attachment copies, key files and ownership records in its hidden folder for the connected account. It does not delete data on your phone. Automatic backups then stay paused until you choose Start new backups.</li>
+<li><strong>Disconnect Google</strong> (Settings, Cloud backup). Asks Google to remove PIVORA's Drive access and clears the sign-in. Nothing is deleted. While disconnected, PIVORA shows no work or financial information and makes no backups. This can also affect PIVORA on every phone using that Google account, and you can reconnect only the same account.</li>
+<li><strong>Without the app.</strong> You can remove PIVORA's access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Google Drive's settings may also offer a way to delete an app's hidden data. Google controls those menus, and they may change.</li>
+</ul>
+<p><strong>Uninstalling PIVORA does not delete your backups in Google Drive.</strong></p>
+</section>
+
+<section aria-labelledby="s13">
+<h2 id="s13">13. Security and important limits</h2>
+<p>This policy describes PIVORA as it is designed to work. No app or storage service is completely secure, and we cannot guarantee that every step described here will work in every situation.</p>
+<ul>
+<li><strong>No outside security review.</strong> PIVORA has not been reviewed by an independent security reviewer.</li>
+<li><strong>Google Drive removal and access are not yet fully confirmed.</strong> We have not yet fully confirmed, using real Google Drive accounts, that automatic removal of old backups, removal of PIVORA's access, and complete deletion of backups from within the app always work as described. If this matters to you, check the result as far as Google's settings allow, and contact us if something appears to remain.</li>
+<li><strong>Extra backups may remain.</strong> If PIVORA cannot get complete information from Google Drive, it is designed to keep backups rather than risk removing the wrong one. More than 3 backups may therefore remain, and older backups may stay longer.</li>
+<li><strong>Google's own systems.</strong> Google controls how long deleted files remain in its systems. Google may also require you to approve PIVORA's access again, and backups pause until you do.</li>
+<li><strong>Keys on your phone.</strong> We have not confirmed whether Android itself removes PIVORA's encryption keys when the app's data is cleared, including through Android's "Clear storage" option. PIVORA is designed to remove any that remain the next time it starts with no data. If it is never opened again, those keys may remain on the phone.</li>
+<li><strong>Other parties.</strong> We do not control how Google, your phone's manufacturer, or apps you share exports with handle information.</li>
+</ul>
+</section>
+
+<section aria-labelledby="s14">
+<h2 id="s14">14. Children</h2>
+<p>PIVORA is intended for adults aged 18 and older.</p>
+</section>
+
+<section aria-labelledby="s15">
+<h2 id="s15">15. Your rights</h2>
+<p>Depending on where you live, you may have legal rights over your personal information. Because your records are on your phone and in your own Google Drive, you can view and correct them using PIVORA, and delete them as described in section 12. For questions, contact us at the address below. We cannot read or restore your records for you.</p>
+</section>
+
+<section aria-labelledby="s16">
+<h2 id="s16">16. Changes to this policy</h2>
+<p>We will publish any update on this page and change the effective date.</p>
+</section>
+
+<section aria-labelledby="s17">
+<h2 id="s17">17. Contact</h2>
+<p>Privacy questions and requests: <a href="mailto:pixplank.support@gmail.com">pixplank.support@gmail.com</a></p>
+</section>
+
+</main>
+<footer><p>PIVORA Privacy Policy. <a href="ar/" hreflang="ar" lang="ar">اقرأ هذه السياسة بالعربية</a></p></footer>
+</div>
+</body>
+</html>
